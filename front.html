@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/d1c2ea8b80.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <title>MOTO MART</title>
+    <style>
+        .navbar-toggler{
+            border:1px solid white;
+        }
+
+        .navbar-toggler-icon{
+            background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+        .menu{
+            color:white;
+            font-weight:50px;
+        }
+
+        #navItem1{
+            color:white;
+            font-family:"Roboto";
+        }
+        #navItem2{
+            color:white;
+            font-family:"Roboto";
+        }#navItem3{
+            color:white;
+            font-family:"Roboto";
+        }
+        #navItem4{
+            color:white;
+            font-family:"Roboto";
+        }
+        #navItem5{
+            color:white;
+            font-family:"Roboto";
+        }
+
+
+        .banner-section-bg-container{
+            height: 100vh;
+            background-image: url("images/banner.png");
+            background-size: cover;
+
+        }
+
+        .banner-heading{
+            color:orange;
+            font-family:"Roboto";
+            font-size:45px;
+            font-weight:300;
+        }
+        .banner-caption{
+            color: white;
+            font-family: "Roboto";
+            font-size: 24px;
+            font-weight: 300;
+        }
+        .custom-button{
+            color:white;
+            background-color: orange;
+            width: 130px;
+            height: 45px;
+            border-width: 0;
+            border-radius: 8px;
+            margin-right: 10px;
+        }
+        .wcu-section{
+            background-color:#f9fbfe;
+        }
+        .featured-car-section{
+            background-color:#f9fbfe;
+        }
+        .wcu-section-heading{
+            color:#183b56;
+            font-family:"Roboto";
+            font-size:16px;
+            font-weight:700;
+        }
+        .wcu-card {
+            text-align: center;
+            background-color: white;
+            border-style: solid;
+            border-width: 1px;
+            border-color: #e5eaf4;
+            border-radius: 16px;
+        }
+        .wcu-card-image {
+            width: 87px;
+            height: 90px;
+        }
+        .wcu-title {
+            color: #323f4b;
+            font-family: "Roboto";
+            font-size: 22px;
+            font-weight: 500;
+        }
+       .wcu-card-description {
+            color: #7b8794;
+            font-family: "Roboto";
+            font-size: 16px;
+        }
+       .follow-us-section {
+          background-color: white;
+        }
+        .follow-us-section-heading {
+          text-align: center;
+          color: #183b56;
+          font-family: "Roboto";
+          font-size: 28px;
+          font-weight: 700;
+        }
+        .follow-us-icon-container {
+          background-color: #faf7e8;
+          width: 80px;
+          height: 80px;
+          border-radius: 40px;
+          margin: 15px;
+          padding-top: 22px;
+          padding-bottom: 14px;
+          padding-right: 16px;
+          padding-left: 22px;
+        }
+        .icon {
+          color: #d0b200;
+          font-size: 35px;
+        }
+        .footer-section {
+          background-color: #0d2436;
+        }
+        .footer-section-mail-id {
+          color: #959ead;
+          font-family: "Roboto";
+          font-weight: bold;
+          font-size: 16px;
+          margin-top: 20px;
+        }
+        .footer-section-address {
+          color: #959ead;
+          font-family: "Roboto";
+          font-size: 14px;
+        }
+       .moto-logo-car{
+           height:200px;
+           width:200px;
+        }
+
+       .mart-logo{
+            width:70px;
+            height:80px;
+
+       }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary bg-primary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold menu" href="#">
+        <img src="images/logocar.png" class="mart-logo"/>
+        Moto
+        <span style="color:yellow;">Mart</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ml-auto ">
+        <a class="nav-link active menu" href="#" id="navItem1">Home</a>
+        <a class="nav-link menu" href="#featuredSection" id="navItem2">Buy</a>
+        <a class="nav-link menu" href="#" id="navItem3">Sell</a>
+          <a class="nav-link menu" href="#wcuSection" id="navItem4">Why Choose us?</a>
+        <a class="nav-link menu" href="#followUsSection" id="navitem5">Follow as</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<div  class="banner-section-bg-container d-flex justify-content-center flex-column">
+    <div class="text-center">
+        <h1 class="banner-heading mb-3">🔍FIND YOUR PERFECT RIDE</h1>
+
+        <p class="banner-caption mb-4">Buy certified used cars at the best prices.</p>
+        <button class="custom-button">Sell</button>
+        <button class="custom-button">Buy</button>
+    </div>
+</div>
+
+<div class="featured-car-section pt-5 pb-5" id="featuredSection">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="wcu-section-heading">Buy Cars</h1>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="wcu-card p-3 mb-3">
+                    <img src="images/creta.avif" class="wcu-card-image"/>
+                    <h1 class="wcu-title mt-3">Hyundai Creta</h1>
+                    <p class="wcu-card-description">2022 | petrol |Manual</p>
+                    <p>₹11.95 Lakh</p>
+                    <button class="btn btn-primary">View Details</button>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="wcu-card p-3 mb-3">
+                    <img src="images/honda.jpg" class="wcu-card-image" />
+                    <h1 class="wcu-title mt-3">Honda City</h1>
+                    <p class="wcu-card-description">
+                        2021 | Petrol | Automatic
+                    </p>
+                    <p>₹9.40 Lakh</p>
+                    <button class="btn btn-primary">View Details</button>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="wcu-card p-3 mb-3">
+                    <img src="images/xuv.webp" class="wcu-card-image" />
+                    <h1 class="wcu-title mt-3">Mahindra XUV700</h1>
+                    <p class="wcu-card-description">
+                        2023 | Diesel | Automatic
+                    </p>
+                    <p >₹18.50 Lakh</p>
+                    <button class="btn btn-primary">View Details</button>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="wcu-card p-3 mb-3">
+                    <img src="images/thar.jpg" class="wcu-card-image" />
+                    <h1 class="wcu-title mt-3">Mahindra Thar</h1>
+                    <p class="wcu-card-description">
+                        2025 | Petrol | Manual
+                    </p>
+                    <p>₹15.23 Lakh</p>
+                    <button class="btn btn-primary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<div class="wcu-section pt-5 pb-5" id = "wcuSection">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="wcu-section-heading">Why Choose us?</h1>
+                <p class="wcu-section-description">All we need is our customer satisfaction and best price for our selling cars abd bike</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="wcu-card p-3 mb-3">
+                    <img src="images/service.png" class="wcu-card-image"/>
+                    <h1 class="wcu-title mt-3">Service Support</h1>
+                    <p class="wcu-card-description">
+                        Experience like customer buy new car giving all service for 1year
+                    </p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="wcu-card p-3 mb-3">
+                    <img src="images/car.png" class="wcu-card-image" />
+                    <h1 class="wcu-title mt-3">Sell moto</h1>
+                    <p class="wcu-card-description">
+                        Giving priority for the seller on demands of price and dealing depend upon the moto condition.
+                    </p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="wcu-card p-3 mb-3">
+                    <img src="images/offer.png" class="wcu-card-image" />
+                    <h1 class="wcu-title mt-3">Best Offers</h1>
+                    <p class="wcu-card-description">
+                        Reference & Offers upto
+                        <span class="offers">10% OFF</span>
+                        on new customer.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="follow-us-section pt-5 pb-5" id="followUsSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="follow-us-section-heading">Follow Us</h1>
+          </div>
+          <div class="col-12">
+            <div class="d-flex flex-row justify-content-center">
+              <div class="follow-us-icon-container">
+                <i class="fab fa-twitter icon"></i>
+              </div>
+              <div class="follow-us-icon-container">
+                <i class="fab fa-instagram icon"></i>
+              </div>
+              <div class="follow-us-icon-container">
+                <i class="fab fa-facebook icon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+</div>
+<div class="footer-section pt-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
+            <img
+              src="images/logocar.png"
+              class="moto-logo-car"
+            />
+            <h1 class="footer-section-mail-id">motomart@motomart.com</h1>
+            <p class="footer-section-address">
+              123 Ayur Vigyan Nagar, New Delhi, India.
+            </p>
+          </div>
+        </div>
+      </div>
+</div>
+
+</body>
+</html>
